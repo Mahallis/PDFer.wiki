@@ -1,2 +1,2 @@
-This is a sidebar!
-[Home](https://github.com/Mahallis/PDFer/wiki/First-page!)
+This is a sidebar!<br>
+[First page](https://github.com/Mahallis/PDFer/wiki/First-page!)
